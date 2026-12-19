@@ -2,7 +2,7 @@
 
 ![patternverdict demo](examples/demo.png)
 
-Measurements in, printable pattern pieces and fabric length out. One tiny pure-Rust binary (476 KB, zero crates,
+Measurements in, printable pattern pieces and fabric length out. One tiny pure-Rust binary (488 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
